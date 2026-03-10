@@ -1,0 +1,30 @@
+skills_list = [
+
+"python",
+"java",
+"c++",
+"machine learning",
+"deep learning",
+"tensorflow",
+"pytorch",
+"pandas",
+"numpy",
+"sql",
+"tableau",
+"power bi",
+"nlp",
+"computer vision",
+"statistics",
+"data analysis",
+"data visualization",
+"scikit-learn",
+"docker",
+"kubernetes",
+"aws",
+"git",
+"linux",
+"html",
+"css",
+"javascript"
+
+]
